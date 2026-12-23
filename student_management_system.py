@@ -47,7 +47,7 @@ for student in l2:
     print("Total = ",total)
     print("Average = ",avg)
 print("All Student Names: ",[s["Name"] for s in l2])
-print("Total Number of Stidents: ",num)
+print("Total Number of Students: ",num)
 # all_average = []
 #all_average.append(avg)
 print("Highest Average = ",max(all_average))
